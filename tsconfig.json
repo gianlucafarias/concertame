@@ -1,0 +1,23 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./packages/design-system"
+    },
+    {
+      "path": "./packages/domain"
+    },
+    {
+      "path": "./packages/database"
+    },
+    {
+      "path": "./packages/sdk"
+    },
+    {
+      "path": "./apps/api"
+    },
+    {
+      "path": "./apps/workers"
+    }
+  ]
+}

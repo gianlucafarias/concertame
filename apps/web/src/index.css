@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 213 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 213 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 213 30% 15%;
+
+    --primary: 213 68% 38%;
+    --primary-foreground: 0 0% 100%;
+
+    --primary-light: 213 60% 52%;
+    --primary-dark: 213 75% 28%;
+
+    --secondary: 210 30% 95%;
+    --secondary-foreground: 213 30% 15%;
+
+    --muted: 210 20% 96%;
+    --muted-foreground: 213 15% 50%;
+
+    --accent: 213 60% 92%;
+    --accent-foreground: 213 68% 38%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 70% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 213 20% 88%;
+    --input: 213 20% 88%;
+    --ring: 213 68% 38%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 213 30% 15%;
+    --sidebar-primary: 213 68% 38%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 213 60% 92%;
+    --sidebar-accent-foreground: 213 68% 38%;
+    --sidebar-border: 213 20% 92%;
+    --sidebar-ring: 213 68% 38%;
+
+    --font-heading: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    --shadow-sm: 0 1px 3px 0 hsl(213 30% 15% / 0.04), 0 1px 2px -1px hsl(213 30% 15% / 0.04);
+    --shadow-md: 0 4px 6px -1px hsl(213 30% 15% / 0.06), 0 2px 4px -2px hsl(213 30% 15% / 0.04);
+    --shadow-lg: 0 10px 25px -3px hsl(213 30% 15% / 0.08), 0 4px 6px -4px hsl(213 30% 15% / 0.04);
+    --shadow-xl: 0 20px 40px -5px hsl(213 30% 15% / 0.12);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-light)));
+  }
+
+  .glass-card {
+    @apply bg-card/80 backdrop-blur-md border border-border;
+    box-shadow: var(--shadow-md);
+  }
+
+  .card-hover {
+    @apply transition-all duration-300;
+  }
+
+  .card-hover:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+  }
+}

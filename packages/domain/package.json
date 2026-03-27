@@ -1,0 +1,22 @@
+{
+  "name": "@concertame/domain",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/packages/domain/src/index.d.ts",
+      "source": "./src/index.ts",
+      "import": "./dist/packages/domain/src/index.js",
+      "default": "./dist/packages/domain/src/index.js"
+    }
+  },
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}

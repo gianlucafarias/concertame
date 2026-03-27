@@ -1,0 +1,18 @@
+{
+  "name": "@concertame/workers",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "NODE_OPTIONS=--conditions=source tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@concertame/database": "0.1.0",
+    "@concertame/domain": "0.1.0",
+    "bullmq": "^5.58.0",
+    "ioredis": "^5.7.0",
+    "pino": "^9.7.0"
+  }
+}
